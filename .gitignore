@@ -42,8 +42,7 @@ build/
 
 # Python generated files
 *.log
-# Raw datasets
-datasets/raw/
+
 # Node.js dependencies
 node_modules/
 
