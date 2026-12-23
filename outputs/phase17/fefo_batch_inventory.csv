@@ -1,0 +1,6 @@
+medicine,batch_number,batch_quantity,expiry_date,days_to_expiry,expiry_status,fefo_priority
+Amoxicillin,AMX001,200,2027-03-15,82,Moderate Risk,1
+Amoxicillin,AMX002,240,2027-08-20,240,Low Risk,2
+Cetirizine,CET001,300,2027-02-10,49,High Risk,1
+Ibuprofen,IBU001,180,2027-04-25,123,Low Risk,1
+Vitamin C,VTC001,250,2027-06-30,189,Low Risk,1

@@ -1,0 +1,11 @@
+medicine,current_stock,total_batch_quantity,number_of_batches,batch_status,batch_quantity_difference,batch_reconciliation_status
+Amlodipine,3000,,,Batch Data Not Entered,3000.0,Pending Batch Entry
+Amoxicillin,1800,440.0,2.0,Batch Data Entered,1360.0,Quantity Difference
+Azithromycin,3200,,,Batch Data Not Entered,3200.0,Pending Batch Entry
+Cetirizine,1500,300.0,1.0,Batch Data Entered,1200.0,Quantity Difference
+Cough Syrup,2500,,,Batch Data Not Entered,2500.0,Pending Batch Entry
+Ibuprofen,2800,180.0,1.0,Batch Data Entered,2620.0,Quantity Difference
+Metformin,3500,,,Batch Data Not Entered,3500.0,Pending Batch Entry
+Multivitamin,1900,,,Batch Data Not Entered,1900.0,Pending Batch Entry
+Paracetamol,2400,,,Batch Data Not Entered,2400.0,Pending Batch Entry
+Vitamin C,2500,250.0,1.0,Batch Data Entered,2250.0,Quantity Difference

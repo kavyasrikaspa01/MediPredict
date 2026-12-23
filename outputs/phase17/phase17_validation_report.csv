@@ -1,0 +1,10 @@
+validation,result
+Inventory recommendation records,True
+Missing reorder points,True
+Negative order quantities,True
+Missing stock coverage,True
+Reorder quantity calculation,True
+FEFO ordering,True
+Batch inventory validation,True
+Expiry classification,True
+Final summary consistency,True

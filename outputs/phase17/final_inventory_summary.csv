@@ -1,0 +1,11 @@
+medicine,current_stock,reorder_point,reorder_status,moq_adjusted_order_qty,stock_coverage_days,stock_coverage_status,expiry_risk_level,expiry_risk_percentage,batch_status
+Amlodipine,3000,2706,Stock Sufficient,0,15.88,Sufficient,Moderate,8.44,Batch Data Not Entered
+Amoxicillin,1800,2240,Reorder Required,440,9.16,Low,Moderate,8.65,Batch Data Entered
+Azithromycin,3200,2838,Stock Sufficient,0,15.43,Sufficient,Moderate,8.22,Batch Data Not Entered
+Cetirizine,1500,1990,Reorder Required,490,7.34,Low,Moderate,8.28,Batch Data Entered
+Cough Syrup,2500,2244,Stock Sufficient,0,12.72,Low,Moderate,8.5,Batch Data Not Entered
+Ibuprofen,2800,3157,Reorder Required,357,13.22,Low,High,9.16,Batch Data Entered
+Metformin,3500,2934,Stock Sufficient,0,17.87,Sufficient,Moderate,8.28,Batch Data Not Entered
+Multivitamin,1900,2165,Reorder Required,265,9.25,Low,High,9.25,Batch Data Not Entered
+Paracetamol,2400,2152,Stock Sufficient,0,12.06,Low,Moderate,8.63,Batch Data Not Entered
+Vitamin C,2500,2942,Reorder Required,442,12.09,Low,High,9.63,Batch Data Entered

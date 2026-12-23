@@ -42,5 +42,3 @@ build/
 
 # Python generated files
 *.log
-# Raw datasets
-datasets/raw/
