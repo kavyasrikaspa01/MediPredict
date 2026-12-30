@@ -1,5 +1,4 @@
-
-# Python virtual environment
+# Python virtual environments
 venv/
 env/
 
@@ -9,36 +8,18 @@ __pycache__/
 
 # Environment variables and secrets
 .env
+.env.*
+
+# Node.js dependencies and build output
+node_modules/
+dist/
+build/
 
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
 
-# VS Code settings (optional)
+# TensorBoard generated event logs
+**/events.out.tfevents.*
+
+# VS Code settings
 .vscode/
-# Python virtual environments
-venv/
-env/
-
-# Python cache
-__pycache__/
-*.py[cod]
-
-# Environment variables
-.env
-.env.*
-
-# Jupyter checkpoints
-.ipynb_checkpoints/
-
-# VS Code
-.vscode/
-
-# Node dependencies
-node_modules/
-
-# Build files
-dist/
-build/
-
-# Python generated files
-*.log
