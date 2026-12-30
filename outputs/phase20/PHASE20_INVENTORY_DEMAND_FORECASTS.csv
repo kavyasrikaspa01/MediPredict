@@ -1,0 +1,11 @@
+medicine,forecast_start,forecast_end,forecast_horizon_weeks,predicted_4week_demand,predicted_average_weekly_demand
+Amlodipine,2026-01-05,2026-01-26,4,3376.43,844.11
+Amoxicillin,2026-01-05,2026-01-26,4,3911.74,977.93
+Azithromycin,2026-01-05,2026-01-26,4,3608.84,902.21
+Cetirizine,2026-01-05,2026-01-26,4,4158.81,1039.7
+Cough Syrup,2026-01-05,2026-01-26,4,4419.71,1104.93
+Ibuprofen,2026-01-05,2026-01-26,4,3025.37,756.34
+Metformin,2026-01-05,2026-01-26,4,4496.65,1124.16
+Multivitamin,2026-01-05,2026-01-26,4,3539.47,884.87
+Paracetamol,2026-01-05,2026-01-26,4,3870.73,967.68
+Vitamin C,2026-01-05,2026-01-26,4,2984.83,746.21

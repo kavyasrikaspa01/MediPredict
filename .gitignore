@@ -23,3 +23,10 @@ build/
 
 # VS Code settings
 .vscode/
+
+# Experimental training checkpoints
+checkpoints/
+
+# Generated training logs
+outputs/phase20_training.log
+outputs/phase20_26week_training.log

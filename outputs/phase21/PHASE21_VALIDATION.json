@@ -1,0 +1,25 @@
+{
+    "generated_on": "2026-12-30",
+    "inventory_medicines": 10,
+    "unique_medicines": 10,
+    "stock_alert_counts": {
+        "SHORTAGE": 10
+    },
+    "expiry_alert_counts": {
+        "BATCH DATA NOT ENTERED": 6,
+        "EXPIRY URGENT": 2,
+        "EXPIRY WARNING": 1,
+        "LOW EXPIRY RISK": 1
+    },
+    "overall_alert_counts": {
+        "CRITICAL": 10
+    },
+    "missing_stock_or_demand": 0,
+    "batch_records_checked": 5,
+    "alert_csv_created": true,
+    "batch_expiry_csv_created": true,
+    "scenario_tests_passed": 7,
+    "scenario_tests_total": 7,
+    "all_scenario_tests_passed": true,
+    "actual_medicines_all_have_shortage": true
+}

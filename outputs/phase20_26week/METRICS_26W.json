@@ -1,0 +1,37 @@
+{
+  "model": "DeepAR",
+  "prediction_length": 26,
+  "context_length": 52,
+  "training_epochs": 10,
+  "medicines": 10,
+  "source_data_end": "2025-12-29",
+  "validation_training_weeks": 262,
+  "validation_weeks": 26,
+  "test_training_weeks": 288,
+  "test_weeks": 26,
+  "final_training_weeks": 314,
+  "forecast_start": "2026-01-05",
+  "forecast_end": "2026-06-29",
+  "predictor_reload_and_inference": "PASSED",
+  "validation": {
+    "period": "VALIDATION",
+    "observations": 244,
+    "MAE": 515.1864016173316,
+    "RMSE": 766.7268855728731,
+    "MAPE": 47.450285422524615,
+    "WAPE": 45.05169142357456,
+    "WQL": 25.27258611417097,
+    "interval_coverage": 67.21311475409836
+  },
+  "test": {
+    "period": "TEST",
+    "observations": 243,
+    "MAE": 353.6754425425588,
+    "RMSE": 526.0247483212495,
+    "MAPE": 60.80370829488735,
+    "WAPE": 49.55293999425832,
+    "WQL": 25.78282374766635,
+    "interval_coverage": 72.8395061728395
+  },
+  "forecast_status": "Historical projection; source data ends 2025-12-29"
+}

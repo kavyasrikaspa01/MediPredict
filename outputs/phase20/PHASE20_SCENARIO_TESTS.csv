@@ -1,0 +1,4 @@
+scenario,test_stock,test_forecast_demand,test_incoming_stock,calculated_net_requirement,expected_net_requirement,passed
+Stock covers demand,500,400,0,0,0,True
+Shortage with partial incoming stock,200,400,100,100,100,True
+Incoming stock covers shortage,200,400,250,0,0,True

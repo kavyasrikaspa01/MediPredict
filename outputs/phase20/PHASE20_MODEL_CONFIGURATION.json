@@ -1,0 +1,29 @@
+{
+  "model": "DeepAR",
+  "frequency": "W-MON",
+  "prediction_length": 4,
+  "context_length": 52,
+  "hidden_size": 40,
+  "num_layers": 2,
+  "training_epochs": 10,
+  "training_data_end": "2025-12-29",
+  "forecast_dates": [
+    "2026-01-05",
+    "2026-01-12",
+    "2026-01-19",
+    "2026-01-26"
+  ],
+  "country": "India",
+  "medicines": [
+    "Amlodipine",
+    "Amoxicillin",
+    "Azithromycin",
+    "Cetirizine",
+    "Cough Syrup",
+    "Ibuprofen",
+    "Metformin",
+    "Multivitamin",
+    "Paracetamol",
+    "Vitamin C"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "inventory_rows":10,
+  "unique_medicines":10,
+  "missing_forecast_values":0,
+  "negative_forecasts":0,
+  "shortfall_calculation_valid":true,
+  "projected_stock_calculation_valid":true,
+  "projected_shortage_medicines":10,
+  "status":"PASSED"
+}
