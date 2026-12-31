@@ -149,3 +149,6 @@ websocket-client==1.9.2
 widgetsnbextension==4.0.16
 yarl==1.25.1
 python-dotenv==1.2.5
+python-jose==3.5.0
+passlib==1.9.6
+bcrypt==5.1.0
